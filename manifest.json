@@ -1,5 +1,5 @@
 {
-  "created": "2026-11-30 00:59:58",
+  "created": "2026-11-30 01:28:41",
   "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:12:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897523:float16:Russian",
@@ -191,6 +191,19 @@
         "eq_high_g": 7.0
       },
       "file": "8 - Конор - (Detroit Become Human).wav",
+      "status": "ok"
+    },
+    {
+      "catalog_number": 9,
+      "id": "clone:1dc752b1",
+      "name": "Elagginn Secret",
+      "settings": {
+        "eq_low_f": 57,
+        "eq_low_g": 7.0,
+        "eq_high_f": 2746,
+        "eq_high_g": 7.0
+      },
+      "file": "9 - Elagginn Secret.wav",
       "status": "ok"
     }
   ]
