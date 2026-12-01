@@ -1,8 +1,8 @@
 {
-  "created": "2026-11-30 01:37:34",
+  "created": "2026-12-02 02:19:36",
   "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
-  "engine_fingerprint": "f5tts:12:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897523:float16:Russian",
+  "engine_fingerprint": "f5tts:13:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897523:float16:Russian",
   "note": "WAV уже содержит скорость, тон, эквалайзер и громкость голоса. Громкость наушников audio.volume не записана в файл — это уровень воспроизведения.",
   "global_settings": {
     "tts": {
@@ -13,12 +13,6 @@
       "stream_device": "cpu",
       "offline_device": "cuda",
       "sample_text": "Привет! Это тестовая фраза для проверки моего голоса.",
-      "qwen": {
-        "customvoice_model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
-        "base_model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
-        "voicedesign_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-        "dtype": "bfloat16"
-      },
       "f5": {
         "model": "F5TTS_v1_Base",
         "ckpt_file": "data/models/f5_russian/F5TTS_v1_Base/model_240000_inference.safetensors",
@@ -37,28 +31,12 @@
         "short_speed": 0.7,
         "duration_margin": 1.1,
         "short_duration_margin": 1.5,
+        "verify_tail": true,
+        "tail_retry_ratio": 0.8,
         "use_stress_marks": false,
         "max_gen_chars": 800,
         "max_loaded_models": 3,
         "allow_cpu_fallback": true
-      },
-      "xtts": {
-        "model": "tts_models/multilingual/multi-dataset/xtts_v2",
-        "speakers": [
-          "Claribel Dervla",
-          "Daisy Studious",
-          "Gracie Wise",
-          "Tammie Ema",
-          "Alison Dietlinde",
-          "Ana Florence",
-          "Annmarie Nele",
-          "Asya Anara",
-          "Brenda Stern",
-          "Gitta Nikolina",
-          "Henriette Usha",
-          "Sofia Hellen"
-        ],
-        "default_speaker": "Claribel Dervla"
       }
     },
     "audio": {
@@ -98,7 +76,8 @@
         "eq_high_g": -3.5
       },
       "file": "1 - GLaDOS.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 2,
@@ -110,7 +89,8 @@
         "eq_low_g": 7.0
       },
       "file": "2 - Omega Суприм.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 3,
@@ -125,7 +105,8 @@
         "eq_high_g": 8.5
       },
       "file": "3 - Сайфер.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 4,
@@ -139,7 +120,8 @@
         "eq_high_g": 10.5
       },
       "file": "4 - Захар.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 5,
@@ -153,7 +135,8 @@
         "eq_high_g": 12.0
       },
       "file": "5 - Екатерина Андреевна.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 6,
@@ -165,7 +148,8 @@
         "eq_low_g": 8.5
       },
       "file": "6 - Паша.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 7,
@@ -178,7 +162,8 @@
         "eq_high_g": 8.5
       },
       "file": "7 - Совунья.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 8,
@@ -191,20 +176,23 @@
         "eq_high_g": 7.0
       },
       "file": "8 - Конор - (Detroit Become Human).wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 9,
       "id": "clone:1dc752b1",
       "name": "Elagginn Secret",
       "settings": {
+        "speed": 1.2,
         "eq_low_f": 57,
         "eq_low_g": 7.0,
         "eq_high_f": 2746,
         "eq_high_g": 7.0
       },
       "file": "9 - Elagginn Secret.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     }
   ]
 }
