@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-02 02:19:36",
+  "created": "2026-12-02 02:21:37",
   "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:13:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897523:float16:Russian",
@@ -193,6 +193,32 @@
       "file": "9 - Elagginn Secret.wav",
       "status": "ok",
       "kept": true
+    },
+    {
+      "catalog_number": 10,
+      "id": "clone:9cdd0e05",
+      "name": "Асами из \"Аватар- Легенда о Корре\"",
+      "settings": {
+        "speed": 0.7,
+        "eq_low_f": 57,
+        "eq_low_g": 1.5,
+        "eq_high_f": 10000,
+        "eq_high_g": -1.5
+      },
+      "file": "10 - Асами из Аватар- Легенда о Корре.wav",
+      "status": "ok"
+    },
+    {
+      "catalog_number": 11,
+      "id": "clone:dc3dd087",
+      "name": "Корра из \"Аватар- Легенда о Корре\"",
+      "settings": {
+        "speed": 0.85,
+        "eq_low_f": 99,
+        "eq_low_g": 5.0
+      },
+      "file": "11 - Корра из Аватар- Легенда о Корре.wav",
+      "status": "ok"
     }
   ]
 }
