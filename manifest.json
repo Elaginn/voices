@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-02 02:26:29",
+  "created": "2026-12-02 02:57:16",
   "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:13:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897523:float16:Russian",
@@ -209,6 +209,20 @@
         "eq_low_g": 5.0
       },
       "file": "11 - Корра из Аватар- Легенда о Корре.wav",
+      "status": "ok"
+    },
+    {
+      "catalog_number": 12,
+      "id": "clone:e962fd49",
+      "name": "Дастин из ОСД",
+      "settings": {
+        "speed": 0.9,
+        "eq_low_f": 173,
+        "eq_low_g": 5.0,
+        "eq_high_f": 9101,
+        "eq_high_g": 3.5
+      },
+      "file": "12 - Дастин из ОСД.wav",
       "status": "ok"
     }
   ]
