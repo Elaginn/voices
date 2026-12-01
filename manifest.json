@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-02 02:21:37",
+  "created": "2026-12-02 02:23:05",
   "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:13:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897523:float16:Russian",
@@ -76,8 +76,7 @@
         "eq_high_g": -3.5
       },
       "file": "1 - GLaDOS.wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 2,
@@ -89,8 +88,7 @@
         "eq_low_g": 7.0
       },
       "file": "2 - Omega Суприм.wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 3,
@@ -105,8 +103,7 @@
         "eq_high_g": 8.5
       },
       "file": "3 - Сайфер.wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 4,
@@ -120,8 +117,7 @@
         "eq_high_g": 10.5
       },
       "file": "4 - Захар.wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 5,
@@ -135,8 +131,7 @@
         "eq_high_g": 12.0
       },
       "file": "5 - Екатерина Андреевна.wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 6,
@@ -148,8 +143,7 @@
         "eq_low_g": 8.5
       },
       "file": "6 - Паша.wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 7,
@@ -162,8 +156,7 @@
         "eq_high_g": 8.5
       },
       "file": "7 - Совунья.wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 8,
@@ -176,8 +169,7 @@
         "eq_high_g": 7.0
       },
       "file": "8 - Конор - (Detroit Become Human).wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 9,
@@ -191,8 +183,7 @@
         "eq_high_g": 7.0
       },
       "file": "9 - Elagginn Secret.wav",
-      "status": "ok",
-      "kept": true
+      "status": "ok"
     },
     {
       "catalog_number": 10,
