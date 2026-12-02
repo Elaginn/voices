@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-02 02:57:16",
+  "created": "2026-12-02 02:59:44",
   "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:13:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897523:float16:Russian",
