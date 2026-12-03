@@ -8,7 +8,6 @@
   body { font-family: system-ui, sans-serif; margin: 0; background: #15171c; color: #e8e8ea; }
   header { padding: 18px 22px; background: #20242c; border-bottom: 1px solid #353a45; position: sticky; top: 0; z-index: 2; }
   h1 { margin: 0 0 6px; font-size: 24px; }
-  .meta { color: #a7aebb; font-size: 13px; margin-bottom: 12px; }
   .bar { display: flex; gap: 8px; flex-wrap: wrap; }
   input[type=search] { flex: 1 1 260px; min-width: 180px; padding: 9px 12px; border-radius: 8px; border: 1px solid #3a404c; background: #12141a; color: inherit; }
   button { padding: 9px 14px; border-radius: 8px; border: 1px solid #4b5262; background: #2c313b; color: inherit; cursor: pointer; }
@@ -17,110 +16,92 @@
   .card { background: #1d2027; border: 1px solid #313640; border-radius: 10px; padding: 14px; }
   .card h2 { font-size: 16px; margin: 0 0 10px; }
   audio { width: 100%; }
-  .settings, .id, .empty { color: #9aa2b1; font-size: 12px; margin-top: 8px; }
+  .desc { color: #c3c9d4; font-size: 13px; line-height: 1.45; margin-top: 10px; white-space: pre-line; }
+  .empty { color: #9aa2b1; font-size: 12px; margin-top: 8px; }
   .card.hidden { display: none; }
 </style>
 </head>
 <body>
 <header>
   <h1>Голоса</h1>
-  <div class="meta">Фраза: Привет! Это тестовая фраза для проверки моего голоса. · Движок: f5tts · Создан: 2026-12-03 00:46:36</div>
   <div class="bar">
-    <input id="search" type="search" placeholder="Поиск по названию, номеру или ID">
+    <input id="search" type="search" placeholder="Поиск по названию, номеру или описанию">
     <button id="playall" type="button">▶ Воспроизвести по очереди</button>
     <button id="stopall" type="button">■ Стоп</button>
   </div>
 </header>
 <main id="cards">
-      <article class="card" data-search="1 glados clone:50920d12">
+      <article class="card" data-search="1 glados glados из игры  portal2">
         <h2>1. GLaDOS</h2>
         <audio controls preload="none" src="WAV/1%20-%20GLaDOS.wav"></audio>
-        <div class="settings">скорость: 1.05; НЧ 99 Гц -8.5 дБ; ВЧ 7569 Гц -3.5 дБ; temperature: 0.05</div>
-        <div class="id">ID: clone:50920d12</div>
+        <div class="desc">GLaDOS из игры  Portal2</div>
       </article>
-      <article class="card" data-search="2 омега суприм clone:8934cec9">
+      <article class="card" data-search="2 омега суприм голос из игры &quot;трнансформеры. баитва за кибертрон&quot;">
         <h2>2. Омега Суприм</h2>
         <audio controls preload="none" src="WAV/2%20-%20%D0%9E%D0%BC%D0%B5%D0%B3%D0%B0%20%D0%A1%D1%83%D0%BF%D1%80%D0%B8%D0%BC.wav"></audio>
-        <div class="settings">скорость: 1.3; НЧ 91 Гц +7.0 дБ</div>
-        <div class="id">ID: clone:8934cec9</div>
+        <div class="desc">Голос из игры &quot;Трнансформеры. Баитва за Кибертрон&quot;</div>
       </article>
-      <article class="card" data-search="3 сайфер clone:9d5041ef">
+      <article class="card" data-search="3 сайфер из фильма форсаж 8">
         <h2>3. Сайфер</h2>
         <audio controls preload="none" src="WAV/3%20-%20%D0%A1%D0%B0%D0%B9%D1%84%D0%B5%D1%80.wav"></audio>
-        <div class="settings">скорость: 0.8; тон: -1.0; НЧ 52 Гц -10.5 дБ; ВЧ 2082 Гц +8.5 дБ</div>
-        <div class="id">ID: clone:9d5041ef</div>
+        <div class="desc">Из фильма Форсаж 8</div>
       </article>
-      <article class="card" data-search="4 захар clone:fb870656">
+      <article class="card" data-search="4 захар ">
         <h2>4. Захар</h2>
         <audio controls preload="none" src="WAV/4%20-%20%D0%97%D0%B0%D1%85%D0%B0%D1%80.wav"></audio>
-        <div class="settings">скорость: 0.75; громкость голоса: 1.2; ВЧ 4774 Гц +10.5 дБ</div>
-        <div class="id">ID: clone:fb870656</div>
       </article>
-      <article class="card" data-search="5 екатерина андреевна clone:987d4b68">
+      <article class="card" data-search="5 екатерина андреевна ">
         <h2>5. Екатерина Андреевна</h2>
         <audio controls preload="none" src="WAV/5%20-%20%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D0%BD%D0%B0.wav"></audio>
-        <div class="settings">скорость: 0.75; НЧ 48 Гц +5.0 дБ; ВЧ 8300 Гц +12.0 дБ</div>
-        <div class="id">ID: clone:987d4b68</div>
       </article>
-      <article class="card" data-search="6 паша clone:e10f6824">
+      <article class="card" data-search="6 паша ">
         <h2>6. Паша</h2>
         <audio controls preload="none" src="WAV/6%20-%20%D0%9F%D0%B0%D1%88%D0%B0.wav"></audio>
-        <div class="settings">скорость: 0.65; НЧ 40 Гц +8.5 дБ</div>
-        <div class="id">ID: clone:e10f6824</div>
       </article>
-      <article class="card" data-search="7 совунья clone:72e06f91">
+      <article class="card" data-search="7 совунья из мультсериала &quot;смешарики&quot;">
         <h2>7. Совунья</h2>
         <audio controls preload="none" src="WAV/7%20-%20%D0%A1%D0%BE%D0%B2%D1%83%D0%BD%D1%8C%D1%8F.wav"></audio>
-        <div class="settings">тон: 1.0; ВЧ 3621 Гц +8.5 дБ</div>
-        <div class="id">ID: clone:72e06f91</div>
+        <div class="desc">Из мультсериала &quot;Смешарики&quot;</div>
       </article>
-      <article class="card" data-search="8 конор - (detroit become human) clone:0080a35b">
-        <h2>8. Конор - (Detroit Become Human)</h2>
-        <audio controls preload="none" src="WAV/8%20-%20%D0%9A%D0%BE%D0%BD%D0%BE%D1%80%20-%20%28Detroit%20Become%20Human%29.wav"></audio>
-        <div class="settings">НЧ 40 Гц +3.5 дБ; ВЧ 3621 Гц +7.0 дБ</div>
-        <div class="id">ID: clone:0080a35b</div>
+      <article class="card" data-search="8 конор из игры detroit become human">
+        <h2>8. Конор</h2>
+        <audio controls preload="none" src="WAV/8%20-%20%D0%9A%D0%BE%D0%BD%D0%BE%D1%80.wav"></audio>
+        <div class="desc">Из игры Detroit Become Human</div>
       </article>
-      <article class="card" data-search="9 elagginn secret clone:1dc752b1">
-        <h2>9. Elagginn Secret</h2>
-        <audio controls preload="none" src="WAV/9%20-%20Elagginn%20Secret.wav"></audio>
-        <div class="settings">скорость: 1.0; НЧ 43 Гц +7.0 дБ; СЧ 200 Гц -1.5 дБ; ВЧ 2000 Гц +5.0 дБ</div>
-        <div class="id">ID: clone:1dc752b1</div>
+      <article class="card" data-search="9 elagginn mlem собственная кастомная озвучка))">
+        <h2>9. Elagginn Mlem</h2>
+        <audio controls preload="none" src="WAV/9%20-%20Elagginn%20Mlem.wav"></audio>
+        <div class="desc">Собственная кастомная озвучка))</div>
       </article>
-      <article class="card" data-search="10 мэй из &quot;аватар - легенда об аанге&quot; clone:fbe8ab02">
-        <h2>10. Мэй из &quot;Аватар - Легенда об Аанге&quot;</h2>
-        <audio controls preload="none" src="WAV/10%20-%20%D0%9C%D1%8D%D0%B9%20%D0%B8%D0%B7%20%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20-%20%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%20%D0%BE%D0%B1%20%D0%90%D0%B0%D0%BD%D0%B3%D0%B5.wav"></audio>
-        <div class="settings">скорость: 0.75; НЧ 63 Гц +8.5 дБ; ВЧ 3970 Гц +3.5 дБ</div>
-        <div class="id">ID: clone:fbe8ab02</div>
+      <article class="card" data-search="10 мэй из мультсериала &quot;аватар - легенда об аанге&quot;">
+        <h2>10. Мэй</h2>
+        <audio controls preload="none" src="WAV/10%20-%20%D0%9C%D1%8D%D0%B9.wav"></audio>
+        <div class="desc">Из мультсериала &quot;Аватар - Легенда об Аанге&quot;</div>
       </article>
-      <article class="card" data-search="11 асами из &quot;аватар - легенда о корре&quot; clone:9cdd0e05">
-        <h2>11. Асами из &quot;Аватар - Легенда о Корре&quot;</h2>
-        <audio controls preload="none" src="WAV/11%20-%20%D0%90%D1%81%D0%B0%D0%BC%D0%B8%20%D0%B8%D0%B7%20%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20-%20%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%20%D0%BE%20%D0%9A%D0%BE%D1%80%D1%80%D0%B5.wav"></audio>
-        <div class="settings">скорость: 0.8; НЧ 75 Гц +5.0 дБ; ВЧ 8300 Гц +1.5 дБ</div>
-        <div class="id">ID: clone:9cdd0e05</div>
+      <article class="card" data-search="11 асами из мультсериала &quot;аватар - легенда о корре&quot;">
+        <h2>11. Асами</h2>
+        <audio controls preload="none" src="WAV/11%20-%20%D0%90%D1%81%D0%B0%D0%BC%D0%B8.wav"></audio>
+        <div class="desc">Из мультсериала &quot;Аватар - Легенда о Корре&quot;</div>
       </article>
-      <article class="card" data-search="12 корра из &quot;аватар - легенда о корре&quot; clone:dc3dd087">
-        <h2>12. Корра из &quot;Аватар - Легенда о Корре&quot;</h2>
-        <audio controls preload="none" src="WAV/12%20-%20%D0%9A%D0%BE%D1%80%D1%80%D0%B0%20%D0%B8%D0%B7%20%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20-%20%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%20%D0%BE%20%D0%9A%D0%BE%D1%80%D1%80%D0%B5.wav"></audio>
-        <div class="settings">скорость: 0.8; громкость голоса: 1.0; НЧ 99 Гц +5.0 дБ; ВЧ 7569 Гц +3.5 дБ</div>
-        <div class="id">ID: clone:dc3dd087</div>
+      <article class="card" data-search="12 корра из мультсериала &quot;аватар - легенда о корре&quot;">
+        <h2>12. Корра</h2>
+        <audio controls preload="none" src="WAV/12%20-%20%D0%9A%D0%BE%D1%80%D1%80%D0%B0.wav"></audio>
+        <div class="desc">Из мультсериала &quot;Аватар - Легенда о Корре&quot;</div>
       </article>
-      <article class="card" data-search="13 мако из &quot;аватар - легенда о корре&quot; clone:5a8900ef">
-        <h2>13. Мако из &quot;Аватар - Легенда о Корре&quot;</h2>
-        <audio controls preload="none" src="WAV/13%20-%20%D0%9C%D0%B0%D0%BA%D0%BE%20%D0%B8%D0%B7%20%D0%90%D0%B2%D0%B0%D1%82%D0%B0%D1%80%20-%20%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%20%D0%BE%20%D0%9A%D0%BE%D1%80%D1%80%D0%B5.wav"></audio>
-        <div class="settings">скорость: 0.89; громкость голоса: 1.7; НЧ 109 Гц +8.5 дБ; ВЧ 9101 Гц +3.5 дБ</div>
-        <div class="id">ID: clone:5a8900ef</div>
+      <article class="card" data-search="13 мако из мультсериала &quot;аватар - легенда о корре&quot;">
+        <h2>13. Мако</h2>
+        <audio controls preload="none" src="WAV/13%20-%20%D0%9C%D0%B0%D0%BA%D0%BE.wav"></audio>
+        <div class="desc">Из мультсериала &quot;Аватар - Легенда о Корре&quot;</div>
       </article>
-      <article class="card" data-search="14 дастин из осд clone:e962fd49">
-        <h2>14. Дастин из ОСД</h2>
-        <audio controls preload="none" src="WAV/14%20-%20%D0%94%D0%B0%D1%81%D1%82%D0%B8%D0%BD%20%D0%B8%D0%B7%20%D0%9E%D0%A1%D0%94.wav"></audio>
-        <div class="settings">скорость: 0.85; громкость голоса: 2.5; НЧ 99 Гц +1.5 дБ; ВЧ 9101 Гц -3.5 дБ</div>
-        <div class="id">ID: clone:e962fd49</div>
+      <article class="card" data-search="14 дастин из сериала &quot;очень странные дела&quot;">
+        <h2>14. Дастин</h2>
+        <audio controls preload="none" src="WAV/14%20-%20%D0%94%D0%B0%D1%81%D1%82%D0%B8%D0%BD.wav"></audio>
+        <div class="desc">Из сериала &quot;Очень странные дела&quot;</div>
       </article>
-      <article class="card" data-search="15 гоблин clone:740e1415">
+      <article class="card" data-search="15 гоблин озвучка голосом дмитрия пучкова">
         <h2>15. Гоблин</h2>
         <audio controls preload="none" src="WAV/15%20-%20%D0%93%D0%BE%D0%B1%D0%BB%D0%B8%D0%BD.wav"></audio>
-        <div class="settings">скорость: 1.05; громкость голоса: 0.8; НЧ 75 Гц +7.0 дБ; ВЧ 3011 Гц +5.0 дБ</div>
-        <div class="id">ID: clone:740e1415</div>
+        <div class="desc">Озвучка голосом Дмитрия Пучкова</div>
       </article>
 </main>
 <script>
