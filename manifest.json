@@ -68,7 +68,6 @@
       "description": "GLaDOS из игры  Portal2",
       "settings": {
         "speed": 1.05,
-        "temperature": 0.05,
         "eq_low_f": 99,
         "eq_low_g": -8.5,
         "eq_high_f": 7569,
