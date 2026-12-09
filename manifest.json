@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-10 01:20:12",
+  "created": "2026-12-10 01:28:11",
   "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:13:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
@@ -310,17 +310,16 @@
     },
     {
       "catalog_number": 16,
-      "id": "clone:0ab8f2d7",
+      "id": "clone:373b7d09",
       "name": "Siri",
       "description": "",
       "settings": {
         "speed": 0.9,
-        "nfe_step": 40,
         "cfg_strength": 2.5,
         "eq_low_f": 97,
-        "eq_low_g": 3.5,
-        "eq_high_f": 9612,
-        "eq_high_g": 4.0
+        "eq_low_g": 5.5,
+        "eq_high_f": 8644,
+        "eq_high_g": 2.5
       },
       "file": "16 - Siri.wav",
       "status": "ok"
