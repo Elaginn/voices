@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-10 01:32:54",
-  "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
+  "created": "2026-12-10 01:50:50",
+  "phrase": "Привет. Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
-  "engine_fingerprint": "f5tts:13:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
+  "engine_fingerprint": "f5tts:14:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
   "note": "WAV уже содержит скорость, тон, эквалайзер и громкость голоса. Громкость наушников audio.volume не записана в файл — это уровень воспроизведения.",
   "global_settings": {
     "tts": {
@@ -12,7 +12,7 @@
       "stream_mode": false,
       "stream_device": "cpu",
       "offline_device": "cuda",
-      "sample_text": "Привет! Это тестовая фраза для проверки моего голоса.",
+      "sample_text": "Привет. Это тестовая фраза для проверки моего голоса.",
       "f5": {
         "model": "F5TTS_v1_Base",
         "ckpt_file": "data/models/f5_russian/F5TTS_v1_Base/model_240000_inference.safetensors",
@@ -28,9 +28,7 @@
         "pause_extra_sec": 0.12,
         "max_speed": 0.9,
         "min_speed": 0.6,
-        "short_speed": 0.7,
         "duration_margin": 1.1,
-        "short_duration_margin": 1.5,
         "verify_tail": true,
         "verify_tail_max_chars": 60,
         "tail_check": "smart",
