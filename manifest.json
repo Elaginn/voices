@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-10 01:28:11",
+  "created": "2026-12-10 01:32:54",
   "phrase": "Привет! Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:13:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
@@ -295,7 +295,7 @@
       "catalog_number": 15,
       "id": "clone:f6f4d50e",
       "name": "Сквидвард",
-      "description": "",
+      "description": "Из мультсериала \"Губка Боб квадратные штаны\"",
       "settings": {
         "speed": 0.7,
         "volume": 1.5,
@@ -312,7 +312,7 @@
       "catalog_number": 16,
       "id": "clone:373b7d09",
       "name": "Siri",
-      "description": "",
+      "description": "Голосовой помощник Apple",
       "settings": {
         "speed": 0.9,
         "cfg_strength": 2.5,
