@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-10 01:50:50",
+  "created": "2026-12-10 01:52:02",
   "phrase": "Привет. Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:14:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
@@ -296,7 +296,7 @@
       "description": "Из мультсериала \"Губка Боб квадратные штаны\"",
       "settings": {
         "speed": 0.7,
-        "volume": 1.5,
+        "volume": 2.0,
         "cfg_strength": 3.5,
         "eq_low_f": 103,
         "eq_low_g": 5.0,
