@@ -1,8 +1,8 @@
 {
-  "created": "2026-12-10 01:52:02",
+  "created": "2026-12-10 20:51:57",
   "phrase": "Привет. Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
-  "engine_fingerprint": "f5tts:14:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
+  "engine_fingerprint": "f5tts:15:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
   "note": "WAV уже содержит скорость, тон, эквалайзер и громкость голоса. Громкость наушников audio.volume не записана в файл — это уровень воспроизведения.",
   "global_settings": {
     "tts": {
@@ -25,10 +25,11 @@
         "remove_silence": false,
         "seed": 7,
         "asr_ref_text": true,
-        "pause_extra_sec": 0.12,
+        "pause_extra_sec": 0.0,
+        "pause_between_sentences_ms": 0,
         "max_speed": 0.9,
         "min_speed": 0.6,
-        "duration_margin": 1.1,
+        "duration_margin": 1.0,
         "verify_tail": true,
         "verify_tail_max_chars": 60,
         "tail_check": "smart",
@@ -212,7 +213,7 @@
       "description": "Из мультсериала \"Аватар - Легенда о Корре\"",
       "settings": {
         "speed": 0.77,
-        "cfg_strength": 5.0,
+        "cfg_strength": 4.0,
         "eq_low_f": 75,
         "eq_low_g": 5.0,
         "eq_high_f": 8300,
@@ -295,7 +296,7 @@
       "name": "Сквидвард",
       "description": "Из мультсериала \"Губка Боб квадратные штаны\"",
       "settings": {
-        "speed": 0.7,
+        "speed": 0.75,
         "volume": 2.0,
         "cfg_strength": 3.5,
         "eq_low_f": 103,
