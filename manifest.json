@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-11 00:57:14",
+  "created": "2026-12-11 14:04:41",
   "phrase": "Привет. Это тестовая фраза для проверки моего голоса.",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:16:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
@@ -198,7 +198,7 @@
       "name": "Мэй",
       "description": "Из мультсериала \"Аватар - Легенда об Аанге\"",
       "settings": {
-        "speed": 0.75,
+        "speed": 0.7,
         "cfg_strength": 2.5,
         "eq_low_g": 9.0,
         "eq_high_f": 3970,
