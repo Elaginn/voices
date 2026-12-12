@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-12 15:02:01",
+  "created": "2026-12-13 01:49:55",
   "phrase": "Привет. Это тестовая фраза для проверки моего голоса",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:16:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
@@ -78,7 +78,8 @@
         "eq_high_g": -5.5
       },
       "file": "1 - GLaDOS.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 2,
@@ -95,7 +96,8 @@
         "eq_high_g": 7.0
       },
       "file": "2 - Сайфер.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 3,
@@ -110,7 +112,8 @@
         "eq_high_g": 10.5
       },
       "file": "3 - Захар.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 4,
@@ -127,7 +130,8 @@
         "eq_high_g": 12.0
       },
       "file": "4 - Екатерина Андреевна.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 5,
@@ -141,7 +145,8 @@
         "eq_low_g": 8.0
       },
       "file": "5 - Паша.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 6,
@@ -158,7 +163,8 @@
         "eq_high_g": 5.0
       },
       "file": "6 - Совунья.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 7,
@@ -174,7 +180,8 @@
         "eq_high_g": 5.0
       },
       "file": "7 - Конор.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 8,
@@ -191,7 +198,8 @@
         "eq_high_g": 5.0
       },
       "file": "8 - Elagginn Mlem.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 9,
@@ -206,7 +214,8 @@
         "eq_high_g": 3.5
       },
       "file": "9 - Мэй.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 10,
@@ -222,7 +231,8 @@
         "eq_high_g": 1.5
       },
       "file": "10 - Асами.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 11,
@@ -239,7 +249,8 @@
         "eq_high_g": 3.5
       },
       "file": "11 - Корра.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 12,
@@ -256,7 +267,8 @@
         "eq_high_g": 3.5
       },
       "file": "12 - Мако.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 13,
@@ -273,7 +285,8 @@
         "eq_high_g": -3.5
       },
       "file": "13 - Дастин.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 14,
@@ -290,7 +303,8 @@
         "eq_high_g": 5.0
       },
       "file": "14 - Гоблин.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 15,
@@ -307,7 +321,8 @@
         "eq_high_g": -3.0
       },
       "file": "15 - Сквидвард.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 16,
@@ -323,7 +338,8 @@
         "eq_high_g": 2.5
       },
       "file": "16 - Siri.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     },
     {
       "catalog_number": 17,
@@ -340,7 +356,8 @@
         "eq_high_g": 4.0
       },
       "file": "17 - Чёрная Вдова.wav",
-      "status": "ok"
+      "status": "ok",
+      "kept": true
     }
   ]
 }
