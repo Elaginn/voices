@@ -1,6 +1,6 @@
 {
-  "created": "2026-12-11 14:04:41",
-  "phrase": "Привет. Это тестовая фраза для проверки моего голоса.",
+  "created": "2026-12-12 15:02:01",
+  "phrase": "Привет. Это тестовая фраза для проверки моего голоса",
   "engine": "f5tts",
   "engine_fingerprint": "f5tts:16:F5TTS_v1_Base:model_240000_inference.safetensors:1348435761:1795897522:vocab.txt:13800:1795897522:float16:Russian",
   "note": "WAV уже содержит скорость, тон, эквалайзер и громкость голоса. Громкость наушников audio.volume не записана в файл — это уровень воспроизведения.",
@@ -12,7 +12,7 @@
       "stream_mode": false,
       "stream_device": "cpu",
       "offline_device": "cuda",
-      "sample_text": "Привет. Это тестовая фраза для проверки моего голоса.",
+      "sample_text": "Привет. Это тестовая фраза для проверки моего голоса",
       "f5": {
         "model": "F5TTS_v1_Base",
         "ckpt_file": "data/models/f5_russian/F5TTS_v1_Base/model_240000_inference.safetensors",
@@ -70,6 +70,7 @@
       "description": "GLaDOS из игры  Portal2",
       "settings": {
         "speed": 0.92,
+        "volume": 0.7,
         "cfg_strength": 3.8,
         "eq_low_f": 109,
         "eq_low_g": 6.0,
@@ -166,9 +167,9 @@
       "description": "Из игры Detroit Become Human",
       "settings": {
         "speed": 0.96,
-        "cfg_strength": 3.0,
-        "eq_low_f": 189,
-        "eq_low_g": 6.5,
+        "cfg_strength": 2.7,
+        "eq_low_f": 135,
+        "eq_low_g": 9.0,
         "eq_high_f": 6902,
         "eq_high_g": 5.0
       },
@@ -198,7 +199,7 @@
       "name": "Мэй",
       "description": "Из мультсериала \"Аватар - Легенда об Аанге\"",
       "settings": {
-        "speed": 0.7,
+        "speed": 0.8,
         "cfg_strength": 2.5,
         "eq_low_g": 9.0,
         "eq_high_f": 3970,
@@ -229,7 +230,7 @@
       "name": "Корра",
       "description": "Из мультсериала \"Аватар - Легенда о Корре\"",
       "settings": {
-        "speed": 0.82,
+        "speed": 0.89,
         "volume": 1.0,
         "cfg_strength": 3.0,
         "eq_low_f": 99,
@@ -314,7 +315,7 @@
       "name": "Siri",
       "description": "Голосовой помощник Apple",
       "settings": {
-        "speed": 1.0,
+        "speed": 1.01,
         "cfg_strength": 2.5,
         "eq_low_f": 97,
         "eq_low_g": 5.5,
@@ -322,6 +323,23 @@
         "eq_high_g": 2.5
       },
       "file": "16 - Siri.wav",
+      "status": "ok"
+    },
+    {
+      "catalog_number": 17,
+      "id": "clone:31af8849",
+      "name": "Чёрная Вдова",
+      "description": "",
+      "settings": {
+        "speed": 0.85,
+        "volume": 1.8,
+        "cfg_strength": 3.7,
+        "eq_low_f": 41,
+        "eq_low_g": 8.0,
+        "eq_high_f": 9268,
+        "eq_high_g": 4.0
+      },
+      "file": "17 - Чёрная Вдова.wav",
       "status": "ok"
     }
   ]
